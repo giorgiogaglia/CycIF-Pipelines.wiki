@@ -1,5 +1,6 @@
 t-CycIF ASHLAR ANALYSIS PIPELINE 
 Step 0: Stitch and register the fields into an "ome.tif" by using Yu-An's "run_ashlar_batch_csv_incell.py"  
+https://gist.github.com/Yu-AnChen/f9030c9d6425cb293846a729d1b224ed 
 Step 1a:(RUN_Step1_new_fields_preilastik_crops.m) 
 -Cut the "ome.tif" into fields of a size specified by the user and cut crops out of each field for Ilastik training. Create full stacks of all cycles and channels. Omits fields that have no cells.   
 Step 1B: (changetifffromZtoXhannel_nocrops.ijm) 
